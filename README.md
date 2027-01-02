@@ -22,3 +22,7 @@
 ## 访问
 
 GitHub Pages: `https://jerry114514.github.io/hd2-planet-history/history.json`
+
+## 授权范围
+
+本仓按文件区分许可。[清单](REUSE.toml)列出的 2 个代码及工作流文件中的项目原创实现和[授权范围说明](LICENSING.md)的原创文字采用 [MITNC-1.1](LICENSES/LicenseRef-MITNC-1.1.txt)（源码可见，非 OSI 开源）。未列文件沿用原有权利状态。历史版本的授权继续有效。

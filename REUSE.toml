@@ -1,0 +1,11 @@
+version = 1
+
+[[annotations]]
+path = [
+    ".github/workflows/record.yml",
+    "LICENSING.md",
+    "scripts/record.py"
+]
+precedence = "closest"
+SPDX-FileCopyrightText = "hd2-planet-history contributors"
+SPDX-License-Identifier = "LicenseRef-MITNC-1.1"
